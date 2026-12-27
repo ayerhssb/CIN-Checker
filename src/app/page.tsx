@@ -10,7 +10,8 @@ export default function HomePage() {
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-5 sm:px-6 sm:py-8 lg:px-8">
         <section className="mb-5 sm:mb-6">
           <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Validate company identifiers with clarity.
+            Validate company identifiers with{" "}
+            <span className="text-blue-600">clarity.</span>
           </h1>
           <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
             Batch-check Indian Corporate Identification Numbers (CIN) and

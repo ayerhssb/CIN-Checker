@@ -1,13 +1,35 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8fafc;
-  --foreground: #0f172a;
+  --background: #fcf9fc;
+  --foreground: #171521;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-slate-50: #fcf9fc;
+  --color-slate-100: #f5eff6;
+  --color-slate-200: #e9dfea;
+  --color-slate-300: #d7cad9;
+  --color-slate-400: #aa9cab;
+  --color-slate-500: #766b79;
+  --color-slate-600: #5e5362;
+  --color-slate-700: #44394b;
+  --color-slate-800: #2d2533;
+  --color-slate-900: #171521;
+  --color-slate-950: #100f18;
+  --color-blue-50: #fbf3fc;
+  --color-blue-100: #f6e8f8;
+  --color-blue-200: #edcff1;
+  --color-blue-300: #dda9e4;
+  --color-blue-400: #c87bd2;
+  --color-blue-500: #b15cbd;
+  --color-blue-600: #9c4da8;
+  --color-blue-700: #803b8b;
+  --color-blue-800: #69316f;
+  --color-blue-900: #4c2451;
+  --color-blue-950: #331a37;
   --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
     "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
@@ -18,4 +40,9 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-sans);
+}
+
+::selection {
+  background: #edcff1;
+  color: #331a37;
 }
