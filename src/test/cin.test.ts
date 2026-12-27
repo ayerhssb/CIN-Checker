@@ -141,7 +141,7 @@ describe("validateCin", () => {
     expect(pre1956Res.parsed.incorporationYear).toBe(1940);
   });
 
-  it("handles known ownership codes including GOI, SGC, OPC, and FLC caveat", () => {
+  it("handles known ownership codes and leaves OPC unrecognized", () => {
     const goiRes = validateCin("U12345DL2001GOI000111", {
       currentYear: CURRENT_YEAR,
     });
@@ -157,9 +157,11 @@ describe("validateCin", () => {
     const opcRes = validateCin("U12345MH2018OPC000111", {
       currentYear: CURRENT_YEAR,
     });
-    expect(opcRes.status).toBe("valid");
+    expect(opcRes.status).toBe("review_required");
     expect(opcRes.parsed.ownershipCode).toBe("OPC");
-    expect(opcRes.parsed.ownershipDescription).toBe("One Person Company");
+    expect(opcRes.parsed.ownershipDescription).toBe(
+      "Unrecognized ownership code"
+    );
   });
 
   it("rejects invalid registration-number characters", () => {

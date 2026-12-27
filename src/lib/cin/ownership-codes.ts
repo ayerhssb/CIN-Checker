@@ -32,13 +32,6 @@ export const OWNERSHIP_CODES: Record<string, OwnershipCodeMetadata> = {
     governmentOwnership: "Indian non-government",
     source: OWNERSHIP_SOURCE,
   },
-  OPC: {
-    code: "OPC",
-    description: "One Person Company",
-    broadCompanyType: "One Person Company",
-    governmentOwnership: "Indian non-government",
-    source: OWNERSHIP_SOURCE,
-  },
   FLC: {
     code: "FLC",
     description: "Public limited foreign company incorporated in India",

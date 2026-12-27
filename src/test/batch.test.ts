@@ -73,10 +73,12 @@ describe("validateBatch", () => {
     expect(res.results[0].status).toBe("invalid");
   });
 
-  it("recognizes OPC in mixed batches", () => {
+  it("flags an unlisted OPC ownership code for review in a batch", () => {
     const res = validateBatch("U12345MH2018OPC000111");
     expect(res.results[0].identifierType).toBe("CIN");
-    expect(res.results[0].status).toBe("valid");
-    expect(res.results[0].parsed.ownershipDescription).toBe("One Person Company");
+    expect(res.results[0].status).toBe("review_required");
+    expect(res.results[0].parsed.ownershipDescription).toBe(
+      "Unrecognized ownership code"
+    );
   });
 });
