@@ -104,7 +104,15 @@ src/
 └── types/               # Shared result types
 e2e/                     # Playwright user-flow tests
 screenshots/             # App screenshots
-ai-chats/                # AI-use notes and conversation export location
+ai-chats/
+├── README.md                         # AI-use notes and engineering log
+├── antigravity/
+│   └── development-CIN-Checker.md
+├── chatgpt/
+│   └── CIN Checker Blueprint.md
+├── github-copilot/
+│   └── Improve Validator UX.md
+└── exports/                          # Full conversation exports
 ```
 
 ## Run it locally
